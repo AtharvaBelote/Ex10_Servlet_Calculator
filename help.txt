@@ -1,0 +1,21 @@
+Unlike standard Java classes, Servlets require a special library from your Tomcat server to compile correctly.
+
+Create the Project: Open IntelliJ IDEA -> New Project. Name it Servlet_Calculator.
+
+Build the Web Structure (Algorithm Steps 2 & 3):
+
+Right-click the Servlet_Calculator project folder -> New -> Directory. Name it web.
+
+Right-click the new web folder -> New -> Directory. Name it WEB-INF.
+
+Add the Servlet API Library:
+
+Go to File -> Project Structure in the top menu.
+
+Click Libraries on the left.
+
+Click the + (Plus) button -> Java.
+
+Navigate to your Tomcat installation folder (e.g., C:\Program Files\Apache\Tomcat9\lib).
+
+Find and select the servlet-api.jar file. Click OK and Apply
